@@ -1,0 +1,36 @@
+# secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# dependencies and build output
+node_modules/
+dist/
+build/
+.next/
+__pycache__/
+.venv/
+target/
+bin/
+obj/
+vendor/
+
+# infrastructure state
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+kubeconfig*
+
+# local data
+*.log
+*.db
+*.sqlite
+
+# editor and OS
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
